@@ -1,0 +1,126 @@
+# Google Ask Gemini in Google Chat - Developer Resources
+
+![Google Ask Gemini in Chat](https://blogger.googleusercontent.com/img/a/AVvXsEhxFqibJAjbI36Wh0AQcDDHO_fR9XtrA9QKXhPp8kYUQ8rBo7He6AqCy5JhOCxegH4e2z5fuVnPglf89jOyfdgJ9cdjs3obi3bnO3i8Hz_fEUomhp_OW9aNPio7KPW8ZnNUDkL-Md6MoyvYX8vwCb8lLjH-AmtfbOViFYhdh3L7bo4ph6Yz6w6E1g6EtX2X=w640-h360)
+
+## Overview
+
+Google rolled out **Ask Gemini in Google Chat** on August 26, 2026 — a unified AI command line that replaces the old Gemini side panel and enables cross-app search across Gmail, Drive, and Calendar.
+
+## Quick Facts
+
+- **Launch Date:** August 26, 2026
+- **Rollout:** Gradual (up to 15 days)
+- **Key Feature:** Search across Gmail, Drive, Calendar from Chat
+- **Eligible Plans:** Business Standard, Business Plus, Enterprise Standard, Enterprise Plus, Google AI Pro for Education
+- **Keyboard Shortcut:** `Ctrl+G` (Windows/ChromeOS) or `Cmd+G` (Mac)
+
+## Documentation Links
+
+- [Official Google Workspace Updates Announcement](https://workspaceupdates.googleblog.com/2026/08/ask-gemini-in-chat.html)
+- [Google Chat Help - Ask Gemini](https://support.google.com/chat/answer/17036303)
+- [Google Workspace Admin Help](https://support.google.com/a/answer/14294738)
+- [Google Takeout/Data Export](https://takeout.google.com/)
+- [TechZila Complete Guide](https://www.techzila.in/2026/08/ask-gemini-google-chat-features-plans-how-to-use-2026.html)
+
+## Key Features
+
+1. **Search Across Workspace** - Gmail, Drive, Calendar
+2. **Conversation Summarization**
+3. **Content Drafting**
+4. **Google Docs/Slides/Sheets Generation**
+5. **Task & Event Management**
+6. **Image Generation**
+7. **Deep Research**
+8. **Web Search**
+9. **Sessions**
+10. **Skills & Third-Party Integrations**
+11. **Daily Priorities**
+
+## Eligible Plans
+
+| Plan | Access |
+|------|--------|
+| Business Standard | ✅ Yes |
+| Business Plus | ✅ Yes |
+| Enterprise Standard | ✅ Yes |
+| Enterprise Plus | ✅ Yes |
+| Google AI Pro for Education | ✅ Yes (Add-on) |
+| Business Starter | ❌ Not included |
+| Free Gmail | ❌ Not included |
+
+## Setup Guide
+
+### Prerequisites
+
+- Business Standard, Business Plus, Enterprise Standard, Enterprise Plus, or Google AI Pro for Education plan
+- Admin must enable:
+  - "Gemini in Workspace in Chat"
+  - "Workspace Intelligence for all apps"
+  - "Workspace Smart Features"
+
+### Steps
+
+1. Confirm your Workspace plan
+2. Admin enables Smart Features & Workspace Intelligence
+3. Wait for rollout (up to 15 days)
+4. Access via Shortcuts menu or `Ctrl+G` / `Cmd+G`
+5. Try starter prompts
+
+## Important Limitations
+
+- ⚠️ English-language accounts only (at launch)
+- ⚠️ Gradual rollout (up to 15 days)
+- ⚠️ No history migration (export old data!)
+- ⚠️ Not available on Business Starter or free Gmail
+- ⚠️ Gems removed from Chat
+
+## Export Old History
+
+```bash
+# Steps to export old Gemini Chat history:
+1. Check if your org permits end-user data export
+2. If not, ask admin to export via Data Export
+3. In Google Takeout, select "Gemini in Workspace" (NOT "Google Chat")
+4. Save exported data before old side panel is removed
+```
+
+## FAQs
+
+### When does it launch?
+August 26, 2026 (15-day rollout)
+
+### Do I need to pay extra?
+No — included in eligible plans
+
+### Keyboard shortcut?
+`Ctrl+G` (Windows/ChromeOS) or `Cmd+G` (Mac)
+
+### Does old history migrate?
+No — export before rollout completes!
+
+### Business Starter eligible?
+No — gated to Business Standard and above
+
+### Other languages?
+Not yet — English-only at launch
+
+### After October 1, 2026?
+Feature stays, but usage limits tighten
+
+## Resources
+
+- [TechZila Complete Guide](https://www.techzila.in/2026/08/ask-gemini-google-chat-features-plans-how-to-use-2026.html)
+- [Official Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/08/ask-gemini-in-chat.html)
+- [Google Chat Help](https://support.google.com/chat/answer/17036303)
+
+## Contributing
+
+If you have tips, tricks, or use cases for Ask Gemini, feel free to share in the discussions!
+
+## License
+
+This guide is for informational purposes. All trademarks belong to their respective owners.
+
+---
+
+*Originally published on [TechZila](https://www.techzila.in)*
