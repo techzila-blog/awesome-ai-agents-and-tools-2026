@@ -43,6 +43,7 @@ Top open-source and proprietary model releases evaluated on coding, reasoning, a
 
 Tested Chrome extensions, research assistants, and automation toolkits:
 
+* **[Orkas](https://github.com/Orkas-AI/Orkas)** — Open-source, local-first desktop AI workforce that coordinates a Commander and specialist agents through one conversation.
 * **[25+ Best AI Chrome Extensions](https://www.techzila.in/2026/08/best-ai-chrome-extensions-2026.html)** — Curated list of tested browser extensions for text synthesis, web scraping, and automated workflow acceleration.  
   👉 *Full Review & Testing: [TechZila Best AI Extensions](https://www.techzila.in/2026/08/best-ai-chrome-extensions-2026.html)*
 
