@@ -25,6 +25,8 @@ Agents capable of asynchronous execution, persistent memory, and multi-step tool
   👉 *Full Architecture & Technical Breakdown: [TechZila Gemini Spark Guide](https://www.techzila.in/2026/08/google-gemini-spark-24-7-ai-agent-explained.html)*
 * **[Agentic AI Frameworks](https://www.techzila.in/2026/08/what-is-agentic-ai-2026.html)** — Multi-agent orchestration systems built around Model Context Protocol (MCP) and subagent concurrency.  
   👉 *Complete Conceptual Guide: [What Is Agentic AI in 2026](https://www.techzila.in/2026/08/what-is-agentic-ai-2026.html)*
+* **[Solgrok](https://lmajster.github.io/sgrok/)** — Autonomous Solana creator-ops agent ($SGROK) that promotes, claims fees, and runs 24/7.  
+  👉 *Project & docs: [GitHub](https://github.com/LMajster/sgrok) · [Bags](https://bags.fm/7QpJ8Pb3pGhoArRPJu3TXbx1p3ezn3TCwz6cMcwQBAGS)*
 
 ---
 
