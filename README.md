@@ -25,6 +25,7 @@ Agents capable of asynchronous execution, persistent memory, and multi-step tool
   👉 *Full Architecture & Technical Breakdown: [TechZila Gemini Spark Guide](https://www.techzila.in/2026/08/google-gemini-spark-24-7-ai-agent-explained.html)*
 * **[Agentic AI Frameworks](https://www.techzila.in/2026/08/what-is-agentic-ai-2026.html)** — Multi-agent orchestration systems built around Model Context Protocol (MCP) and subagent concurrency.  
   👉 *Complete Conceptual Guide: [What Is Agentic AI in 2026](https://www.techzila.in/2026/08/what-is-agentic-ai-2026.html)*
+* **[Workforce Wave](https://www.workforcewave.com/)** — AI voice agents / virtual receptionists that answer business phone lines 24/7, handle caller questions, and send structured call summaries and follow-up alerts to staff. Built by an independent team in Mt. Pleasant, SC.
 
 ---
 
